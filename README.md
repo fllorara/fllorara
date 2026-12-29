@@ -1,14 +1,15 @@
-## Hi there 👋🏻
+## Hi, I'm Flora 👋🏻
 
-I’m Flora! One of my favorite hobbies is reading, and I think that’s part of why I enjoy analytics too. I like figuring out what the numbers are telling me and how to turn that information into something clear and meaningful 📚
+I'm currently pursuing my M.S. in Business Analytics & AI. What I enjoy most about analytics is exploring data, asking questions, and figuring out how the findings can be used to make better business decisions!
 
 ### A little about me: 
 
-- 🎓 I'm currently pursuing my M.S. in Business Analytics & AI
-- 📝 I work with SQL, Excel, Power BI, Tableau, and Alteryx
-- 🌱 I’m continuing to strengthen my skills in data cleaning, identifying meaningful metrics, and communicating insights clearly
-- 🎯 I’m interested in how analytics can be used to understand performance, anticipate trends, and support decisions
-- 💬 My projects include a mix of selected coursework and personal data analytics projects
+- 🎓 Graduate student in Business Analytics & AI
+- 💻 Working with Python, SQL, Excel, Power BI, Tableau, and Alteryx
+- 📊 Interested in business performance, customer behavior, and predictive analytics
+- 🌱 Always looking for opportunities to apply what I've learned to real-world business problems
+- 📚 An avid reader outside of analytics
 
+Here, you'll find a mix of academic and personal projects where I apply analytics to different business problems and explore topics I'm interested in.
 
-Thanks for stopping by! I’m currently building out my portfolio and adding projects as I go 🏃🏻‍♀️‍➡️
+Thanks for stopping by! ☺️
