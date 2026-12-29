@@ -1,6 +1,6 @@
 ## Hi, I'm Flora 👋🏻
 
-I'm currently pursuing my M.S. in Business Analytics & AI. What I enjoy most about analytics is exploring data, asking questions, and figuring out how the findings can be used to make better business decisions!
+I'm currently pursuing my M.S. in Business Analytics & AI. One of the things that draws me to analytics is that there's often a human story behind the numbers. I enjoy exploring those stories and making sense of what they reveal about people's behaviors, preferences, and decisions.
 
 ### A little about me: 
 
