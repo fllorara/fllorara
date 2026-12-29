@@ -8,7 +8,7 @@ I'm currently pursuing my M.S. in Business Analytics & AI. What I enjoy most abo
 - 💻 Working with Python, SQL, Excel, Power BI, Tableau, and Alteryx
 - 📊 Interested in business performance, customer behavior, and predictive analytics
 - 🌱 Always looking for opportunities to apply what I've learned to real-world business problems
-- 📚 An avid reader outside of analytics
+- 🌎 Outside of analytics, I enjoy traveling, reading, and trying new cuisines
 
 Here, you'll find a mix of academic and personal projects where I apply analytics to different business problems and explore topics I'm interested in.
 
